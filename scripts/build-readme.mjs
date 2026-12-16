@@ -28,11 +28,14 @@ function row(p) {
   return `<tr><td width="56">${logo}</td><td><b>${esc(p.name)}</b>${who}<br>${esc(p.summary_en)}<br><sub>${esc(p.stack.join(' · '))}</sub></td><td>${links.join('<br>')}</td></tr>`
 }
 
-/** Builds the Markdown block for the given projects: the open-source repos first, then one table per service. */
+/** Builds the Markdown block for the given projects: the public repos first (open source, then source available), then one table per service. */
 export function render(projects) {
   const out = []
-  const open = projects.filter((p) => p.repo)
-  if (open.length) out.push(`**Open source:** ${open.map((p) => `[${p.repo.split('/').pop()}](${p.repo})`).join(' · ')}`, '')
+  const repos = (list) => list.map((p) => `[${p.repo.split('/').pop()}](${p.repo})`).join(' · ')
+  const open = projects.filter((p) => p.repo && !p.license)
+  const available = projects.filter((p) => p.repo && p.license)
+  if (open.length) out.push(`**Open source:** ${repos(open)}`, '')
+  if (available.length) out.push(`**Source available** (${[...new Set(available.map((p) => p.license))].join(', ')}): ${repos(available)}`, '')
   for (const [service, title] of SECTIONS) {
     const items = projects.filter((p) => p.service === service)
     if (!items.length) continue
