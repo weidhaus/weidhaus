@@ -1,5 +1,5 @@
 {
-  "$comment": "Single source for the project showcase: weidhaus.com reads this file, README.md is generated from it (node scripts/build-readme.mjs). purpose_de is the short purpose tag the site shows for every project; client_de names an anonymous client by trade and city, facts_de holds up to three figures the case study states (value, label), and logo is a path on weidhaus.com. Entries with caseStudy: true have a German case study in case-studies/<id>.md. Client entries stay anonymous until the client agrees to be named.",
+  "$comment": "Single source for the project showcase: weidhaus.com reads this file, README.md is generated from it (node scripts/build-readme.mjs). purpose_de is the short purpose tag the site shows for every project; client_de names an anonymous client by trade and city, facts_de holds up to three figures the case study states (value, label), logo is a path on weidhaus.com, and license (optional) marks a public repo whose licence is not open source, such as FSL-1.1-ALv2. Entries with caseStudy: true have a German case study in case-studies/<id>.md. Client entries stay anonymous until the client agrees to be named.",
   "projects": [
     {
       "id": "sales-automation",
@@ -79,9 +79,10 @@
       "service": "ai",
       "audiences": ["smb", "founder"],
       "pitch_de": "Meetings aufnehmen und transkribieren, komplett lokal auf dem Mac.",
-      "summary_en": "Local-first macOS meeting recorder: mic and system audio as separate tracks, on-device transcription, speaker-tagged transcripts.",
+      "summary_en": "Local-first macOS meeting recorder: mic and system audio as separate tracks, on-device transcription, speakers named once and recognised later, summaries and action items written on the Mac, MCP access for AI apps.",
       "stack": ["Swift", "macOS", "on-device ASR"],
-      "repo": null,
+      "repo": "https://github.com/weidhaus/meetfacts",
+      "license": "FSL-1.1-ALv2",
       "site": "https://meetfacts.com",
       "caseStudy": true
     },
@@ -95,9 +96,10 @@
       "service": "ai",
       "audiences": ["smb", "founder"],
       "pitch_de": "Diktieren per Tastendruck, der Text erscheint am Cursor, ohne Cloud.",
-      "summary_en": "Push-to-talk dictation daemon for macOS with on-device transcription; text is inserted at the cursor.",
+      "summary_en": "Push-to-talk dictation for macOS: transcribed on the Apple Neural Engine and typed at the cursor in any app, with vocabulary, rephrasing on request and a Command Mode that edits selected text.",
       "stack": ["Swift", "macOS", "on-device ASR"],
-      "repo": null,
+      "repo": "https://github.com/weidhaus/holdfn",
+      "license": "FSL-1.1-ALv2",
       "site": "https://holdfn.com",
       "caseStudy": true
     },

@@ -2,16 +2,19 @@
 
 # Justus-Constantin Weidhaus
 
-I build automations and AI tools for small businesses and founders: lead routing and CRM sync, Google Workspace and HR
-plumbing, and local-first AI where the data should not leave the machine. Most of it is self-hosted, containerised and
-watched by alerts rather than by people.
+I build automations and AI tools for German small businesses and founders who want less manual office work: lead
+routing and CRM sync, Google Workspace and HR plumbing, and AI that runs locally or self-hosted where the data should
+not leave the house. Most of it is containerised and watched by alerts rather than by people. Remote only.
 
-Freelance work and case studies: [weidhaus.com](https://weidhaus.com) · Contact: jc@weidhaus.com
+**Work with me:** [book a free 30-minute call](https://cal.weid.cloud/weidhaus) · case studies on
+[weidhaus.com](https://weidhaus.com) · info@weidhaus.com
 
 ## What I build
 
 <!-- projects:start -->
 **Open source:** [Gmail-Signature-Manager-for-Google-Workspace](https://github.com/weidhaus/Gmail-Signature-Manager-for-Google-Workspace) · [spoor](https://github.com/weidhaus/spoor) · [Chronato](https://github.com/weidhaus/Chronato) · [ntfy-inbox](https://github.com/weidhaus/ntfy-inbox)
+
+**Source available** (FSL-1.1-ALv2): [meetfacts](https://github.com/weidhaus/meetfacts) · [holdfn](https://github.com/weidhaus/holdfn)
 
 ### Process automation
 
@@ -25,8 +28,8 @@ Freelance work and case studies: [weidhaus.com](https://weidhaus.com) · Contact
 ### AI tools, self-hosted
 
 <table>
-<tr><td width="56"><img src="https://weidhaus.com/logos/meetfacts.svg" width="44" height="44" alt=""></td><td><b>Meetfacts</b><br>Local-first macOS meeting recorder: mic and system audio as separate tracks, on-device transcription, speaker-tagged transcripts.<br><sub>Swift · macOS · on-device ASR</sub></td><td><a href="https://weidhaus.com/projekte/meetfacts/">Case study</a><br><a href="https://meetfacts.com">Site</a></td></tr>
-<tr><td width="56"><img src="https://weidhaus.com/logos/holdfn.svg" width="44" height="44" alt=""></td><td><b>HoldFn</b><br>Push-to-talk dictation daemon for macOS with on-device transcription; text is inserted at the cursor.<br><sub>Swift · macOS · on-device ASR</sub></td><td><a href="https://weidhaus.com/projekte/holdfn/">Case study</a><br><a href="https://holdfn.com">Site</a></td></tr>
+<tr><td width="56"><img src="https://weidhaus.com/logos/meetfacts.svg" width="44" height="44" alt=""></td><td><b>Meetfacts</b><br>Local-first macOS meeting recorder: mic and system audio as separate tracks, on-device transcription, speakers named once and recognised later, summaries and action items written on the Mac, MCP access for AI apps.<br><sub>Swift · macOS · on-device ASR</sub></td><td><a href="https://weidhaus.com/projekte/meetfacts/">Case study</a><br><a href="https://meetfacts.com">Site</a><br><a href="https://github.com/weidhaus/meetfacts">Code</a></td></tr>
+<tr><td width="56"><img src="https://weidhaus.com/logos/holdfn.svg" width="44" height="44" alt=""></td><td><b>HoldFn</b><br>Push-to-talk dictation for macOS: transcribed on the Apple Neural Engine and typed at the cursor in any app, with vocabulary, rephrasing on request and a Command Mode that edits selected text.<br><sub>Swift · macOS · on-device ASR</sub></td><td><a href="https://weidhaus.com/projekte/holdfn/">Case study</a><br><a href="https://holdfn.com">Site</a><br><a href="https://github.com/weidhaus/holdfn">Code</a></td></tr>
 <tr><td width="56"><img src="https://weidhaus.com/logos/meetartifacts.svg" width="44" height="44" alt=""></td><td><b>meetartifacts</b><br>Matches meeting notes to CRM deals and uploads them, with Google Calendar integration.<br><sub>TypeScript · HubSpot API · Google Calendar · Docker</sub></td><td></td></tr>
 <tr><td width="56"><img src="https://weidhaus.com/logos/ntfy-inbox.svg" width="44" height="44" alt=""></td><td><b>ntfy inbox</b><br>Self-hosted topic inventory and searchable report archive for your own ntfy server, with read-only MCP tools.<br><sub>Python · MCP · ntfy</sub></td><td><a href="https://github.com/weidhaus/ntfy-inbox">Code</a></td></tr>
 </table>
